@@ -11,30 +11,45 @@
 - [ ] SQLの習得
 
 ## 経過
-どのようなRDBMSを用いるか  
-### -- MySQL --  
+どのようなRDBMSを用いるか
 
-<利点><br>
+### MySQL
+
+**利点**
+
 - 利用可能データ量が膨大
 - 複数同時アクセスに強い
 - 各個人に権限付与可能
-<欠点><br>
+
+**欠点**
+
 - サーバー・環境構築が必須
 
-### -- SQLite --  
+### SQLite
 
-<利点><br>
+**利点**
+
 - 環境構築・サーバーが不要
-<欠点><br>
+- データベースが1つのファイルなので、コピーや受け渡しが簡単
+
+**欠点**
+
 - 複数同時アクセスに弱い(特に書き込み)
-- 権限設定が不可能
-- 利用可能データ量が少ない
+- 権限設定が不可能(ファイルのアクセス権だけで管理する)
+
+データ量の上限は約281TBなので、今回の規模では問題にならない。
 
 ### メモ
 - 私一人しか使わなさそう
 - 今回使う範囲は和歌山大学祭の商品表など、小規模に収まる予定
 - DBを使う最初なので、環境構築などができないと思った。
-## 使えそうなリンク  
-https://www.javadrive.jp/sqlite/ <br>
 
-https://qiita.com/shikuno_dev/items/13de104aa2c2adf8aead 
+## 使えそうなリンク
+
+- https://www.javadrive.jp/sqlite/
+- https://qiita.com/shikuno_dev/items/13de104aa2c2adf8aead
+- [SQLite の上限値（公式）](https://www.sqlite.org/limits.html)
+
+## 資料
+
+- [概念設計](concept_design.md)
